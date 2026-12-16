@@ -1,0 +1,27 @@
+EL VIRUS 3D — MANTENIMIENTO / FIN DE 2026
+
+Este paquete contiene una web estática independiente, sin frameworks, compilación
+ni dependencias externas. No modifica la nueva aplicación Laravel.
+
+PUBLICACIÓN EN GITHUB PAGES
+1. Conservá el ZIP de respaldo de la web anterior.
+2. Identificá la rama y carpeta actualmente usadas para publicar GitHub Pages.
+3. Sustituí el contenido publicado por index.html, 404.html, .nojekyll y assets/.
+   No dejes los HTML ni builds anteriores servidos, para evitar que estén accesibles
+   mediante rutas directas. Conservá el archivo CNAME existente (si lo hay) y la
+   configuración del dominio. Este ZIP no cambia ningún registro DNS.
+4. Si se publica con GitHub Actions, verificá que el flujo despliegue este contenido
+   estático, no el build anterior. No es necesario usar npm.
+5. Comprobá la portada y una ruta antigua, en escritorio y celular.
+
+index.html es la página principal; 404.html muestra el aviso también cuando
+se visita una ruta inexistente. GitHub Pages responde 404 en esas rutas; la
+portada principal sigue siendo una página estática normal (HTTP 200).
+El aviso visual de escritorio se muestra completo, sin recortes. La versión
+vertical de celular conserva el mismo logo y mensaje con texto adaptable.
+
+La portada no incluye noindex para evitar solicitar su desindexación durante
+una pausa breve. La página 404 sí incluye noindex.
+No incluye formularios, cookies ni scripts. No hay un contador ni fecha precisa
+de reapertura. Para volver al sitio anterior, restaurá el respaldo o el commit
+correspondiente en GitHub. Este paquete no se ha desplegado automáticamente.
