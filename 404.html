@@ -3,25 +3,74 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#100619">
   <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#100619">
   <meta name="description" content="El Virus 3D está preparando una nueva experiencia. Nuestra web estará en mantenimiento por unos días. ¡Nos vemos en 2027!">
   <title>El Virus 3D | ¡Nuestro Virus está mutando!</title>
-  <link rel="icon" type="image/webp" href="/assets/logo.webp">
+  <link rel="icon" type="image/png" href="/assets/logo-navideno.png">
   <link rel="stylesheet" href="/assets/mantenimiento.css">
+  <script src="/assets/multimedia.js" defer></script>
 </head>
 <body>
   <main class="maintenance">
-    <h1 class="visually-hidden">¡Nuestro Virus está mutando!</h1>
-    <div class="desktop-poster">
-      <img src="/assets/mantenimiento.webp" alt="El Virus 3D. Estamos preparando una nueva experiencia. Nuestra web estará en mantenimiento por unos días. ¡Nos vemos en 2027!" width="1672" height="941" fetchpriority="high">
-    </div>
-    <section class="mobile-poster" aria-label="Aviso de mantenimiento">
-      <img class="logo" src="/assets/logo.webp" alt="El Virus 3D" width="2048" height="730">
-      <p class="headline" aria-hidden="true">¡Nuestro Virus está <strong>mutando!</strong></p>
+    <section class="poster" aria-label="Aviso de mantenimiento">
+      <img class="logo" src="/assets/logo-navideno.png" alt="El Virus 3D, edición navideña" width="1536" height="1024" fetchpriority="high">
+      <h1 class="headline">¡Nuestro Virus está <strong>mutando!</strong></h1>
       <p class="message">Estamos preparando una nueva experiencia.<br><br>Nuestra web estará en mantenimiento por unos días.</p>
       <p class="farewell">¡Nos vemos en <strong>2027!</strong></p>
     </section>
+    <section class="video-column" aria-labelledby="news-heading">
+      <h2 class="games-heading" id="news-heading">Novedades para este 2027</h2>
+      <div class="media-card video-card">
+        <div class="video-placeholder" aria-hidden="true"><span class="play-symbol">▶</span><span>Video 01</span></div>
+        <video autoplay muted loop playsinline disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noremoteplayback" preload="metadata" aria-label="Video 1" aria-describedby="video-status-1">
+          <source src="/assets/videos/video-1.mp4" type="video/mp4">
+          Tu navegador no admite videos HTML5.
+        </video>
+        <button class="video-expand" type="button" aria-label="Ampliar video 1" aria-haspopup="dialog" aria-controls="video-modal" disabled></button>
+        <p class="video-status" id="video-status-1" role="status">Próximamente · Video 01</p>
+      </div>
+      <div class="media-card video-card">
+        <div class="video-placeholder" aria-hidden="true"><span class="play-symbol">▶</span><span>Video 02</span></div>
+        <video autoplay muted loop playsinline disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noremoteplayback" preload="metadata" aria-label="Video 2" aria-describedby="video-status-2">
+          <source src="/assets/videos/video-2.mp4" type="video/mp4">
+          Tu navegador no admite videos HTML5.
+        </video>
+        <button class="video-expand" type="button" aria-label="Ampliar video 2" aria-haspopup="dialog" aria-controls="video-modal" disabled></button>
+        <p class="video-status" id="video-status-2" role="status">Próximamente · Video 02</p>
+      </div>
+      <div class="media-card video-card">
+        <div class="video-placeholder" aria-hidden="true"><span class="play-symbol">▶</span><span>Video 03</span></div>
+        <video autoplay muted loop playsinline disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noremoteplayback" preload="metadata" aria-label="Video 3" aria-describedby="video-status-3">
+          <source src="/assets/videos/video-3.mp4" type="video/mp4">
+          Tu navegador no admite videos HTML5.
+        </video>
+        <button class="video-expand" type="button" aria-label="Ampliar video 3" aria-haspopup="dialog" aria-controls="video-modal" disabled></button>
+        <p class="video-status" id="video-status-3" role="status">Próximamente · Video 03</p>
+      </div>
+    </section>
+    <nav class="games-column" aria-labelledby="games-heading">
+      <h2 class="games-heading" id="games-heading">Continuá jugando nuestros juegos a través de <a href="https://elvirus3d.itch.io/" target="_blank" rel="noopener noreferrer">Itch.io</a></h2>
+      <a class="media-card game-card" href="https://elvirus3d.itch.io/virus-fight-web" target="_blank" rel="noopener noreferrer" aria-label="Jugar a Virus Fight Web (abre en otra pestaña)">
+        <span class="game-placeholder" aria-hidden="true"><span>EL VIRUS 3D</span><strong>Virus Fight Web</strong></span>
+        <img src="/assets/juegos/virus-fight-web.webp" alt="" width="630" height="500" decoding="async">
+        <span class="game-caption">Virus Fight Web<span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="media-card game-card" href="https://elvirus3d.itch.io/virus-futbol-web" target="_blank" rel="noopener noreferrer" aria-label="Jugar a Virus Fútbol Web (abre en otra pestaña)">
+        <span class="game-placeholder" aria-hidden="true"><span>EL VIRUS 3D</span><strong>Virus Fútbol Web</strong></span>
+        <img src="/assets/juegos/virus-futbol-web.webp" alt="" width="1024" height="1024" decoding="async">
+        <span class="game-caption">Virus Fútbol Web<span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="media-card game-card" href="https://elvirus3d.itch.io/la-escalera" target="_blank" rel="noopener noreferrer" aria-label="Jugar a La Escalera (abre en otra pestaña)">
+        <span class="game-placeholder" aria-hidden="true"><span>EL VIRUS 3D</span><strong>La Escalera</strong></span>
+        <img src="/assets/juegos/la-escalera.webp" alt="" width="315" height="250" decoding="async">
+        <span class="game-caption">La Escalera<span aria-hidden="true">↗</span></span>
+      </a>
+    </nav>
   </main>
+  <dialog class="video-modal" id="video-modal" aria-label="Video ampliado">
+    <button class="video-minimize" type="button" autofocus>Minimizar</button>
+    <div class="expanded-video"></div>
+  </dialog>
 </body>
 </html>

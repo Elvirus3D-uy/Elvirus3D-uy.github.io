@@ -1,27 +1,78 @@
-EL VIRUS 3D — MANTENIMIENTO / FIN DE 2026
+EL VIRUS 3D — WEB ESTÁTICA NAVIDEÑA
 
-Este paquete contiene una web estática independiente, sin frameworks, compilación
-ni dependencias externas. No modifica la nueva aplicación Laravel.
+DISTRIBUCIÓN
+En escritorio: tres columnas. Izquierda: tres videos, de arriba abajo.
+Centro: logo navideño grande y textos de mantenimiento.
+El fondo cósmico sin textos ni logo cubre toda la web.
+Encima de los juegos aparece la leyenda con acceso al perfil de Itch.io.
+Derecha: tres imágenes enlazadas a tus juegos, de arriba abajo.
+En celulares: primero el cartel, después los videos y luego los juegos.
 
-PUBLICACIÓN EN GITHUB PAGES
-1. Conservá el ZIP de respaldo de la web anterior.
-2. Identificá la rama y carpeta actualmente usadas para publicar GitHub Pages.
-3. Sustituí el contenido publicado por index.html, 404.html, .nojekyll y assets/.
-   No dejes los HTML ni builds anteriores servidos, para evitar que estén accesibles
-   mediante rutas directas. Conservá el archivo CNAME existente (si lo hay) y la
-   configuración del dominio. Este ZIP no cambia ningún registro DNS.
-4. Si se publica con GitHub Actions, verificá que el flujo despliegue este contenido
-   estático, no el build anterior. No es necesario usar npm.
-5. Comprobá la portada y una ruta antigua, en escritorio y celular.
+ARCHIVOS QUE TENÉS QUE SUBIR
+Las rutas son relativas a la carpeta que contiene index.html.
+Respetá exactamente los nombres en minúsculas y las extensiones.
 
-index.html es la página principal; 404.html muestra el aviso también cuando
-se visita una ruta inexistente. GitHub Pages responde 404 en esas rutas; la
-portada principal sigue siendo una página estática normal (HTTP 200).
-El aviso visual de escritorio se muestra completo, sin recortes. La versión
-vertical de celular conserva el mismo logo y mensaje con texto adaptable.
+Posición             Archivo
+Video superior       assets/videos/video-1.mp4
+Video central        assets/videos/video-2.mp4
+Video inferior       assets/videos/video-3.mp4
+Virus Fight Web      assets/juegos/virus-fight-web.webp
+Virus Fútbol Web     assets/juegos/virus-futbol-web.webp
+La Escalera          assets/juegos/la-escalera.webp
 
-La portada no incluye noindex para evitar solicitar su desindexación durante
-una pausa breve. La página 404 sí incluye noindex.
-No incluye formularios, cookies ni scripts. No hay un contador ni fecha precisa
-de reapertura. Para volver al sitio anterior, restaurá el respaldo o el commit
-correspondiente en GitHub. Este paquete no se ha desplegado automáticamente.
+Los enlaces ya están configurados, en ese mismo orden:
+https://elvirus3d.itch.io/virus-fight-web
+https://elvirus3d.itch.io/virus-futbol-web
+https://elvirus3d.itch.io/la-escalera
+Se abren en otra pestaña. Funcionan incluso antes de subir las imágenes.
+
+IMÁGENES YA INCORPORADAS
+Arriba: VFight.webp -> assets/juegos/virus-fight-web.webp.
+Medio: VirusFutbolWeb.webp -> assets/juegos/virus-futbol-web.webp.
+Abajo: LaEscalera.webp -> assets/juegos/la-escalera.webp.
+Se copiaron sin recomprimir ni modificar los originales.
+
+VIDEOS YA INCORPORADOS
+Arriba: El_Virus_3D_Proximamente_2027_16x9.mp4 -> video-1.mp4 (36 s).
+Medio: ElVirus3D_2027_Trailer_Web.mp4 -> video-2.mp4 (54 s).
+Abajo: MyColab_Promo_2027_1080p.mp4 -> video-3.mp4 (42 s).
+Se conservó el video sin recomprimir y se eliminaron las pistas de audio
+de las copias de la web. Los archivos originales de Descargas siguen intactos.
+
+FORMATOS
+Videos: MP4 con video H.264. La web los mantiene siempre silenciados;
+las tres copias incluidas además carecen de pista de audio.
+Imágenes: WebP real. Las tres imágenes proporcionadas ya están incluidas.
+Las imágenes se estiran para llenar todo el rectángulo, aunque se deformen.
+Videos recomendados: 1280 x 720 px, también en 16:9.
+Los videos se muestran completos, sin recortar; otra proporción deja bandas libres.
+No alcanza con cambiar la extensión: convertí el archivo al formato indicado.
+Comprimí los videos para que tres reproducciones no demoren la carga.
+
+Los videos se reproducen automáticamente en bucle y siempre en silencio.
+No muestran controles de reproducción, volumen ni barra de progreso.
+Al hacer clic o tocar un video, se amplía. El único botón es Minimizar,
+que devuelve el mismo video a su lugar. También se puede cerrar con Escape.
+Si el visitante tiene activada la preferencia de movimiento reducido,
+no se inicia la reproducción automática. Algunos navegadores también pueden
+restringirla. No hay controles para activar sonido.
+Si un video no puede cargarse, se muestra un aviso de no disponibilidad.
+No necesitás editar HTML para reemplazar archivos conservando estos nombres.
+Después de subirlos, recargá la página; si ves contenido anterior, probá Ctrl+F5.
+
+CARTEL Y LOGO (YA INCLUIDOS)
+assets/fondo-navideno.webp: fondo general, sin textos ni logo.
+assets/mantenimiento-navideno.webp: cartel anterior, conservado como respaldo.
+assets/logo-navideno.png: logo navideño central para escritorio, celular y favicon.
+Los archivos anteriores se conservan como respaldo.
+
+PUBLICACIÓN
+No requiere npm, frameworks, servidor de aplicación ni compilación.
+El flujo de GitHub Pages copia index.html, 404.html y toda la carpeta assets/.
+Subí los archivos multimedia al repositorio dentro de esas mismas carpetas e
+incluilos en la publicación. Copiarlos solamente en tu PC no actualiza la web.
+Conservá CNAME, la verificación de Google y la configuración de GitHub Pages.
+404.html usa las mismas columnas y rutas absolutas desde la raíz del dominio
+para que funcionen incluso al entrar a una dirección antigua o inexistente.
+
+Estos cambios son locales; no se publicaron automáticamente.
